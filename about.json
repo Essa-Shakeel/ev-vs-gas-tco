@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Compares a gas car and an EV driven the same kilometres each year",
+    "Counts energy, maintenance, insurance, plates and depreciation year by year",
+    "Optional financing: interest on the price after rebates, amortized monthly",
+    "Finds the break-even year and cost per km for each car",
+    "Shows yearly CO2 for both cars, with an editable grid intensity"
+  ],
+  "how": "Each year's cost is `energy + maintenance + insurance + plates + depreciation + interest`. Energy is `km / 100 x use per 100 km x price`, with the price changing by its yearly rate. Depreciation is `value x rate`, where value starts at the price minus rebates and falls each year. The break-even year is the first year the EV's cumulative cost is at or below the gas car's.",
+  "topics": ["electric-vehicles", "car-ownership", "total-cost-of-ownership", "personal-finance"]
+}

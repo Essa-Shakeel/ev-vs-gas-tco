@@ -1,0 +1,14 @@
+{
+  "name": "ev-vs-gas-tco",
+  "version": "1.0.0",
+  "description": "Total cost of owning an electric vs gas car: fuel, maintenance, depreciation and break-even year.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/ev-vs-gas-tco/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
